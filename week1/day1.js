@@ -1,4 +1,4 @@
-// variables
+// today we study about variables.
 var name="Harshit kumar"// Function scope 
 var a=10;
 var a=20;              // redeclaration    give out put 20
